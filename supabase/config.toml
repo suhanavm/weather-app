@@ -1,0 +1,4 @@
+project_id = "weather-app"
+
+[functions.weather]
+verify_jwt = true
